@@ -352,7 +352,6 @@
       'data-platform': {
         title: 'Data Analytics Platform',
         body: `
-        <p><strong>Data Analytics Platform</strong></p>
         <ul>
           <li>Search and track financial instruments using unique identifiers and symbols</li>
           <li>Monitor price movements, trading volumes, and transaction trends</li>
