@@ -339,24 +339,24 @@
       `
       },
       // Sodel Solutions projects
-        'enterprise-apps': {
-          title: 'Enterprise Application Suite',
-          body: `
-            <p><strong>Administrative Portal:</strong> Manage partner configurations</p>
-            <p><strong>Partner Portal:</strong> Digital product management</p>
-            <p><strong>Financial Product Portal:</strong> Application and management workflows</p>
-            <p><strong>Dynamic URLs:</strong> Customer communications and partner links</p>
-            <p><strong>Digital Voucher Portal:</strong> Issuance and redemption platform</p>
+      'enterprise-apps': {
+        title: 'Enterprise Application Suite',
+        body: `
+          <p><strong>Administrative Portal:</strong> Manage partner configurations</p>
+          <p><strong>Partner Portal:</strong> Digital product management</p>
+          <p><strong>Financial Product Portal:</strong> Application and management workflows</p>
+          <p><strong>Dynamic URLs:</strong> Customer communications and partner links</p>
+          <p><strong>Digital Voucher Portal:</strong> Issuance and redemption platform</p>
         `
       },
-      derivium: {
-        title: 'DeriviumData',
+      'data-platform': {
+        title: 'Data Analytics Platform',
         body: `
-        <p><strong>Financial Securities Analytics Platform</strong></p>
+        <p><strong>Data Analytics Platform</strong></p>
         <ul>
-          <li>Search & track stocks, shares using ISIN, DID, symbols</li>
-          <li>Price movements, trade volumes & transaction trends</li>
-          <li>Analytics-driven insights on trading patterns & market activity</li>
+          <li>Search and track financial instruments using unique identifiers and symbols</li>
+          <li>Monitor price movements, trading volumes, and transaction trends</li>
+          <li>Generate analytics-driven insights into trading patterns and market activity</li>
         </ul>
       `
       },
