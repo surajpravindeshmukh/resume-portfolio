@@ -1,6 +1,5 @@
 /**
  * Modern Resume - Interactive Features
- * Dynamic experience calculator integrated naturally into the sentence
  * Includes mobile-friendly tooltips and interactive UI elements
  */
 
@@ -8,106 +7,12 @@
   'use strict';
 
   // ============================================
-  // SECTION 1: DYNAMIC EXPERIENCE CALCULATOR
-  // ============================================
-
-  // Function to calculate experience from start date to today
-  function calculateTotalExperience(startDate) {
-    const today = new Date();
-    let years = today.getFullYear() - startDate.getFullYear();
-    let months = today.getMonth() - startDate.getMonth();
-
-    // Adjust for negative months
-    if (months < 0) {
-      years--;
-      months += 12;
-    }
-
-    // Adjust for day of month (if today's date is before start date's day)
-    if (today.getDate() < startDate.getDate()) {
-      months--;
-      if (months < 0) {
-        years--;
-        months += 12;
-      }
-    }
-
-    return { years, months };
-  }
-
-  // Function to format experience naturally (e.g., "8 years and 3 months" or "8.5 years")
-  function formatExperienceNatural(years, months) {
-    if (years === 0 && months === 0) return "just started";
-
-    // If months are 6 or more, round to .5
-    if (months >= 6) {
-      const halfYear = years + 0.5;
-      if (Number.isInteger(halfYear)) {
-        return `${halfYear} years`;
-      }
-      return `${halfYear} years`;
-    }
-
-    // If months are less than 6, show as exact years and months
-    if (months === 0) {
-      return `${years} years`;
-    }
-
-    if (months === 1) {
-      return `${years} years and ${months} month`;
-    }
-
-    return `${years} years and ${months} months`;
-  }
-
-  // Function to update the hero subtitle with natural experience text
-  function updateExperienceInHero() {
-    // Start date: February 26, 2018
-    const startDate = new Date(2018, 1, 26); // Month is 0-indexed, so 1 = February
-
-    // Calculate experience
-    const { years, months } = calculateTotalExperience(startDate);
-    const experienceText = formatExperienceNatural(years, months);
-
-    // Find the hero subtitle element
-    const heroSubtitle = document.querySelector('.hero-subtitle');
-
-    if (heroSubtitle) {
-      // Get the current HTML
-      let currentHTML = heroSubtitle.innerHTML;
-
-      // Replace the hardcoded "7+ years" or any existing experience text with dynamic one
-      const experiencePattern = /\d+(?:\+)?\s*years(?:\s+and\s+\d+\s+months?)?/i;
-
-      if (experiencePattern.test(currentHTML)) {
-        // Replace existing experience text with dynamic one
-        currentHTML = currentHTML.replace(experiencePattern, experienceText);
-        heroSubtitle.innerHTML = currentHTML;
-        console.log(`✅ Experience updated: ${experienceText}`);
-      } else {
-        // If pattern not found, try to insert after the quote icon
-        const quoteIcon = '<i class="fas fa-quote-left" style="margin-right: 6px; opacity: 0.6;"></i>';
-        if (currentHTML.includes(quoteIcon)) {
-          // Insert experience text after the quote icon
-          const newHTML = currentHTML.replace(quoteIcon, `${quoteIcon} ${experienceText} `);
-          heroSubtitle.innerHTML = newHTML;
-          console.log(`✅ Experience inserted: ${experienceText}`);
-        } else {
-          console.warn('⚠️ Could not find place to insert experience text');
-        }
-      }
-    } else {
-      console.warn('⚠️ Hero subtitle element not found');
-    }
-  }
-
-  // ============================================
-  // SECTION 2: INTERACTIVE MODALS
+  // SECTION 1: INTERACTIVE MODALS
   // ============================================
   // Modal system handles all interactive content
 
   // ============================================
-  // SECTION 3: SMOOTH SCROLLING FOR ANCHOR LINKS
+  // SECTION 2: SMOOTH SCROLLING FOR ANCHOR LINKS
   // ============================================
 
   function initSmoothScrolling() {
@@ -129,7 +34,7 @@
   }
 
   // ============================================
-  // SECTION 4: SKILL BADGE ANIMATIONS
+  // SECTION 3: SKILL BADGE ANIMATIONS
   // ============================================
 
   function initSkillBadgeAnimations() {
@@ -145,7 +50,7 @@
   }
 
   // ============================================
-  // SECTION 5: FADE-IN ANIMATIONS FOR JOB ITEMS
+  // SECTION 4: FADE-IN ANIMATIONS FOR JOB ITEMS
   // ============================================
 
   function initFadeInAnimations() {
@@ -163,7 +68,7 @@
   }
 
   // ============================================
-  // SECTION 6: CONTACT ITEMS HOVER EFFECTS
+  // SECTION 5: CONTACT ITEMS HOVER EFFECTS
   // ============================================
 
   function initContactHoverEffects() {
@@ -180,7 +85,7 @@
   }
 
   // ============================================
-  // SECTION 7: LINKEDIN LINK HANDLER
+  // SECTION 6: LINKEDIN LINK HANDLER
   // ============================================
 
   function initLinkedInLink() {
@@ -194,7 +99,7 @@
   }
 
   // ============================================
-  // SECTION 8: LAZY LOADING & VIEWPORT FIXES
+  // SECTION 7: LAZY LOADING & VIEWPORT FIXES
   // ============================================
 
   function initLazyLoading() {
@@ -215,14 +120,11 @@
   }
 
   // ============================================
-  // SECTION 9: INITIALIZE EVERYTHING
+  // SECTION 8: INITIALIZE EVERYTHING
   // ============================================
 
   function init() {
     console.log('🚀 Suraj Deshmukh Resume - Initializing...');
-
-    // Initialize experience calculator
-    updateExperienceInHero();
 
     // Initialize interactive features
     initSmoothScrolling();
@@ -242,7 +144,7 @@
   }
 
   // ============================================
-  // SECTION 10: PDF DOWNLOAD ON ROLE TAG CLICK
+  // SECTION 9: PDF DOWNLOAD ON ROLE TAG CLICK
   // ============================================
 
   function initPDFDownload() {

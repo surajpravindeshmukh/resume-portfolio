@@ -24,7 +24,7 @@ A responsive personal resume web application built with HTML, CSS, and JavaScrip
 
 - `index.html` — main resume page
 - `styles.css` — responsive styling and visual layout
-- `script.js` — dynamic experience calculator, modal handling, and resume download logic
+- `script.js` — modal handling, interactive features, and resume download logic
 - `downloads/resume.pdf` — downloadable resume asset
 
 ## 📱 Responsive Breakpoints
