@@ -381,8 +381,8 @@
       `
       },
       // MITS Global projects
-      plum: {
-        title: 'PLUM',
+      'data-management': {
+        title: 'Partner Management Platform',
         body: `
         <ul>
           <li>Lead management system for partners</li>
@@ -390,8 +390,8 @@
         </ul>
       `
       },
-      swift: {
-        title: 'SWIFT',
+      'client-onboarding': {
+        title: 'Digital Onboarding Platform',
         body: `
         <ul>
           <li>Digital client on-boarding platform</li>
@@ -399,8 +399,8 @@
       `
       },
       // Green Point projects
-      'tg-campus': {
-        title: 'TG Campus',
+      'learning-platform': {
+        title: 'Learning Management Platform (LMP)',
         body: `
         <ul>
           <li>Online learning & test prep platform for grades 5-12</li>
@@ -409,10 +409,10 @@
         </ul>
       `
       },
-      cms: {
-        title: 'CMS',
+      'content-management': {
+        title: 'Content Management Platform',
         body: `
-        <p><strong>Centralized Content Management System</strong> integrated with TG Campus</p>
+        <p><strong>Content Management Platform</strong> integrated with LMP</p>
         <ul>
           <li>Manage & map questionnaire and assessment content</li>
           <li>Content assigned to batches, courses, sections & lectures</li>
