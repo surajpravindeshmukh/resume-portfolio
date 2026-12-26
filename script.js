@@ -294,7 +294,7 @@
           <li>Networking & knowledge sharing sessions</li>
           <li>Hanging out with friends over coffee</li>
         </ul>
-        <p>These experiences enrich both personal and professional life.</p>
+        <p>These experiences enrich both personal and professional life</p>
       `
       },
       // Hero subtitle topics
@@ -302,7 +302,7 @@
         title: 'Angular & .NET Solutions',
         body: `
         <ul>
-          <li>Developed full-stack web applications using Angular 21 and .NET Web APIs.</li>
+          <li>Developed full-stack web applications using Angular 21 and .NET Web APIs</li>
           <li>Delivered full-stack enterprise applications</li>
           <li>Integrated REST APIs & databases</li>
         </ul>
@@ -323,8 +323,8 @@
         body: `
         <ul>
           <li>Upgraded Angular 8 → 21 across projects</li>
-          <li>Modernized existing Angular applications by adopting modern Angular features and best practices.</li>
-          <li>Optimized Angular application performance by implementing lazy loading, optimizing API calls and data handling, minimizing unnecessary component rendering, and improving overall application load times.</li>
+          <li>Modernized existing Angular applications by adopting modern Angular features and best practices</li>
+          <li>Optimized Angular application performance by implementing lazy loading, optimizing API calls and data handling, minimizing unnecessary component rendering, and improving overall application load times</li>
         </ul>
       `
       },
@@ -359,25 +359,24 @@
         </ul>
       `
       },
-      gsb: {
-        title: 'GSB Bookings',
+      'booking-platform': {
+        title: 'Booking & Management Platform',
         body: `
-        <p><strong>Temple Management System</strong></p>
         <ul>
-          <li>Manages multiple temples under single trust</li>
-          <li>Event & Puja booking system for devotees</li>
-          <li>Admin portal for backend management</li>
+          <li>Manage multiple locations under a centralized administrative system</li>
+          <li>Event and service booking functionality</li>
+          <li>Payment gateway integration for online transactions</li>
+          <li>Administrative portal for managing bookings and operations</li>
         </ul>
       `
       },
-      hammer: {
-        title: 'HAMMER',
+      'legacy-modernization': {
+        title: 'Legacy Application Modernization',
         body: `
-        <p><strong>Legacy Migration Project</strong></p>
         <ul>
-          <li>Migrated Fox Pro application to .NET</li>
-          <li>JavaScript for frontend development</li>
-          <li>Modernized legacy system architecture</li>
+          <li>Migrated a legacy FoxPro application to ASP.NET Core Web API using .NET 8</li>
+          <li>Developed frontend functionality using JavaScript</li>
+          <li>Modernized the application architecture for improved maintainability</li>
         </ul>
       `
       },
