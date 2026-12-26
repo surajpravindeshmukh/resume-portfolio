@@ -339,15 +339,15 @@
       `
       },
       // Sodel Solutions projects
-      'yes-pay': {
-        title: 'YES Pay Suite',
-        body: `
-        <p><strong>YES Pay Assist:</strong> Admin portal - manage partner configurations</p>
-        <p><strong>YES Pay Hub:</strong> Partner portal - digital product management</p>
-        <p><strong>FD Portal:</strong> Fixed deposit opening & management</p>
-        <p><strong>Dynamic URLs:</strong> Welcome letters & partner links</p>
-        <p><strong>Gift Card Portal:</strong> Issuance & redemption platform</p>
-      `
+        'enterprise-apps': {
+          title: 'Enterprise Application Suite',
+          body: `
+            <p><strong>Administrative Portal:</strong> Manage partner configurations</p>
+            <p><strong>Partner Portal:</strong> Digital product management</p>
+            <p><strong>Financial Product Portal:</strong> Application and management workflows</p>
+            <p><strong>Dynamic URLs:</strong> Customer communications and partner links</p>
+            <p><strong>Digital Voucher Portal:</strong> Issuance and redemption platform</p>
+        `
       },
       derivium: {
         title: 'DeriviumData',
