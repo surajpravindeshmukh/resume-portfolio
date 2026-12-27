@@ -1,4 +1,4 @@
-# Suraj Deshmukh — Team Lead & Senior Software Engineer Portfolio
+# Suraj Deshmukh - Manager & Senior Software Engineer Portfolio
 
 A responsive personal resume web application built with HTML, CSS, and JavaScript. It highlights professional experience, technical skills, certifications, and interests with an interactive modern layout.
 
